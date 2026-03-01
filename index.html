@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Professionnel - FANASINA Anja</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Section Accueil -->
+    <header id="accueil">
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#services">Services</a></li>
+                    
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hero-content">
+                <div class="hero-image">
+                    <img src="images/manja.png" alt="FANASINA Anja" class="profile-image">
+                </div>
+                <div class="hero-text">
+                    <p class="greeting">Designer UI/UX</p>
+                    <h1>Bonjour, je suis FANASINA  <br><span class="highlight">Anja</span>ranirina Zoelimalala.</h1> <h3>Je suis une étudiante de l'<span class="highlight">EMIT</span> Fianarantsoa.</p>
+                  <p>  <a href="#contact" class="btn-primary">Me contacter</a> </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section À propos -->
+    <section id="apropos">
+        <div class="container">
+            <h2 class="section-title">À propos de moi</h2>
+            <div class="apropos-grid">
+                <div class="apropos-image">
+                    <img src="images/flore.jpg" alt="FANASINA Anja">
+                </div>
+                <div class="apropos-content">
+                    <p>Je suis un développeur web passionné basé à Madagascar. Je crée des sites web beaux et fonctionnels qui offrent une expérience utilisateur exceptionnelle.</p>
+                    
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="card-header">
+                                <i class="fas fa-code"></i>
+                                <h3>Compétences</h3>
+                            </div>
+                            <ul>
+                               
+                                <li>Développement Web</li>
+                                <li>Design d'applications</li>
+                                <li>HTML/CSS</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="card-header">
+                                <i class="fas fa-briefcase"></i>
+                                <h3>LOISIRS</h3>
+                            </div>
+                            <ul>
+
+                               
+                                <li>Lire des livres</li>
+                                <li>jeu vidéo</li>
+                                <li>cuisiner</li>
+                                
+                            </ul>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="card-header">
+                                <i class="fas fa-graduation-cap"></i>
+                                <h3>Formation</h3>
+                            </div>
+                            <ul>
+                                <li><span>2025 :</span> Baccalauréat Série D</li>
+                                <li><span>2022 :</span> BEPC</li>
+                                <li><span>2018 :</span> CEPE</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Services -->
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">Mes Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Web Design</h3>
+                    <p>Création de sites web responsifs et modernes adaptés à vos besoins et à votre image.</p>
+                    <a href="#contact" class="card-link">En savoir plus →</a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-crop-alt"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Conception d'interfaces intuitives et d'expériences utilisateur fluides pour web et mobile.</p>
+                    <a href="#contact" class="card-link">En savoir plus →</a>
+                </div>
+                <div class="service-card">
+                    <i class="fab fa-app-store"></i>
+                    <h3>App Design</h3>
+                    <p>Design d'applications mobiles engageantes pour iOS et Android centré sur l'utilisateur.</p>
+                    <a href="#contact" class="card-link">En savoir plus →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+   </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contactez-moi</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p><i class="fas fa-paper-plane"></i> fanasinajazo@gmail.com</p>
+                    <p><i class="fas fa-phone-alt"></i> 0349519283</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i> </a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                  
+                </div>
+                <form class="contact-form" action="mailto:fanasina.anja@email.com" method="post" enctype="text/plain">
+                    <input type="text" name="nom" placeholder="Votre nom" required>
+                    <input type="email" name="email" placeholder="Votre email" required>
+                    <textarea name="message" rows="5" placeholder="Votre message"></textarea>
+                    <button type="submit" class="btn-submit">Envoyer</button>
+                </form>
+            </div>
+        </div>
+        <footer class="copyright">
+            <p>&copy; 2026 FANASINA Anja. Créé avec <i class="fas fa-heart"></i> à Madagascar</p>
+        </footer>
+    </section>
+
+    <!-- Bouton retour haut -->
+    <a href="#accueil" id="back-to-top" title="Retour en haut">↑</a>
+</body>
+</html>
